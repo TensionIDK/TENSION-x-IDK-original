@@ -1,0 +1,32 @@
+{
+  "entities": {
+    "User": {
+      "collection": "users",
+      "fields": {
+        "userId": { "type": "string", "required": true },
+        "email": { "type": "string", "required": true },
+        "boundDeviceId": { "type": "string", "required": true },
+        "updatedAt": { "type": "timestamp", "required": true }
+      }
+    },
+    "AppConfig": {
+      "collection": "app_config",
+      "fields": {
+        "apk_url": { "type": "string", "required": true },
+        "latest_version": { "type": "number", "required": true },
+        "min_version": { "type": "number", "required": true },
+        "force_update": { "type": "boolean", "required": true }
+      }
+    },
+    "DeviceTrial": {
+      "collection": "device_trials",
+      "fields": {
+        "email": { "type": "string", "required": true },
+        "device_id": { "type": "string", "required": true },
+        "trial_start": { "type": "timestamp", "required": true },
+        "trial_end": { "type": "timestamp", "required": true },
+        "status": { "type": "string", "required": true }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "819741550787",
+    "project_id": "tension-x-idk",
+    "storage_bucket": "tension-x-idk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819741550787:android:79c21466ba5d13ebf69a76",
+        "android_client_info": {
+          "package_name": "com.tension.idk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTxfxonG0gJy2-qa4MyVc0rawcgWnwTV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

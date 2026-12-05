@@ -1,0 +1,6 @@
+{
+  "name": "TENSION v6",
+  "description": "App-specific local VPN tunnel for selectively routing network traffic and freezing UDP & TCP packets for a single Android application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
